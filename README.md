@@ -3,7 +3,7 @@ My First Repository
 
 ## My Favorite Movie: Fast & Furious
 ---
-	**Genre:** Street Racing, Action, Crime
+  **Genre:** Street Racing, Action, Crime
   **Director:** Rob Cohen
   **Actors:** Vin Diesel, Paul Walker, Michelle Rodriguez, Jordana Brewster
 
